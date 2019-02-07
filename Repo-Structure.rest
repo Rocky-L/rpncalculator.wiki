@@ -1,0 +1,10 @@
+```
+|_ src
+    |_ main
+        |_ java
+    |_ test
+        |_ java
+|_ target
+|_ README.md
+|_ pom.xml
+```
